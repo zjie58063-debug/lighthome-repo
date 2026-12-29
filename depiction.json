@@ -18,6 +18,11 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
+          "markdown": "## 0.1.15\n\n- 关闭长触时跳过锁屏、解锁后的延迟处理。仅在启用「上一个 App」动作时记录应用切换。\n- 缩小键盘监听范围，减少黑名单判断时重复查询前台应用的次数。\n- 按需复用振动反馈对象，保留原有手势和设置。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "## 0.1.14\n\n- 长触时长可选快、中、慢三档，对应 0.4、0.55、0.8 秒。\n- 按 App 禁用：填写 App 名称或 Bundle ID，多个用逗号分隔。\n- 双击和长触动作可自选，包括回桌面、多任务、锁屏、切到上一个 App 和打开控制中心。既有开关和默认动作保留。",
           "useSpacing": true
         },
