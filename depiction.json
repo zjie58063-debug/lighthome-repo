@@ -18,6 +18,11 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
+          "markdown": "## 0.1.9\n\n- 新增 LightHome 图标，在 Sileo 和系统设置中显示。\n- 开启「双击轻触回桌面或打开多任务」后，在 App 内双击轻触 Home 回桌面，在桌面双击轻触打开多任务。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "## 0.1.8\n\n作者署名更新为「柿子」。",
           "useSpacing": true
         },
