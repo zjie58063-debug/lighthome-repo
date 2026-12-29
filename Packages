@@ -1,6 +1,6 @@
 Package: local.lighthome
 Name: LightHome
-Version: 0.1.9
+Version: 0.1.10
 Architecture: iphoneos-arm64
 Description: Light Home button tap for Touch ID iPhones.
 Maintainer: LightHome
@@ -9,8 +9,8 @@ Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 SileoDepiction: https://zjie58063-debug.github.io/lighthome-repo/depiction.json
 Icon: https://zjie58063-debug.github.io/lighthome-repo/LightHomeIcon.png
-Filename: LightHome_0.1.9_iphoneos-arm64.deb
-Size: 26556
-MD5sum: e684660027b849a84691e570b0d16e4f
-SHA256: 41db7bc8cbe725ebfec0ccfd4d562ddf3ae44acd7c7eb0de8155aecfc832f11c
+Filename: LightHome_0.1.10_iphoneos-arm64.deb
+Size: 36068
+MD5sum: da7553646ad71c750664175c89d2f1c1
+SHA256: 896e2f697f5d1ffb7fde82f5cbd75af460446086e42812332665c891ea72bde5
 

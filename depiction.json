@@ -18,6 +18,11 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
+          "markdown": "## 0.1.10\n\n- 桌面双击轻触 Home 改用系统多任务入口，并支持双击识别振动反馈。\n- 修正系统设置中的 LightHome 图标大小和圆角。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "## 0.1.9\n\n- 新增 LightHome 图标，在 Sileo 和系统设置中显示。\n- 开启「双击轻触回桌面或打开多任务」后，在 App 内双击轻触 Home 回桌面，在桌面双击轻触打开多任务。",
           "useSpacing": true
         },
