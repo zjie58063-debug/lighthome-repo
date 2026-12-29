@@ -18,6 +18,11 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
+          "markdown": "## 0.1.13\n\n- 锁屏期间暂停长触锁屏识别，解锁后约 1.2 秒恢复，避免系统「轻触打开」后立即误锁。 ",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "## 0.1.12\n\n- 新增「长触 Home 锁屏」开关，默认关闭。开启后轻放手指约 0.55 秒即可锁屏，无需按下实体键。",
           "useSpacing": true
         },
