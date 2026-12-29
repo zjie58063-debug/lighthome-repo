@@ -18,6 +18,11 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
+          "markdown": "## 0.1.12\n\n- 新增「长触 Home 锁屏」开关，默认关闭。开启后轻放手指约 0.55 秒即可锁屏，无需按下实体键。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "## 0.1.11\n\n- 恢复 0.1.9 的双击轻触识别顺序，处理 0.1.10 中双击回桌面和打开多任务失效的问题。",
           "useSpacing": true
         },
