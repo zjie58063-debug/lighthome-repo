@@ -18,6 +18,11 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
+          "markdown": "## 0.1.14\n\n- 长触时长可选快、中、慢三档，对应 0.4、0.55、0.8 秒。\n- 按 App 禁用：填写 App 名称或 Bundle ID，多个用逗号分隔。\n- 双击和长触动作可自选，包括回桌面、多任务、锁屏、切到上一个 App 和打开控制中心。既有开关和默认动作保留。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "## 0.1.13\n\n- 锁屏期间暂停长触锁屏识别，解锁后约 1.2 秒恢复，避免系统「轻触打开」后立即误锁。 ",
           "useSpacing": true
         },

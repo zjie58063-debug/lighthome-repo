@@ -6,10 +6,10 @@ Version: 1.0
 Architectures: iphoneos-arm64
 Components: main
 Description: LightHome rootless iOS tweaks
-Date: Tue, 29 Dec 2026 06:23:52 GMT
+Date: Tue, 29 Dec 2026 06:31:31 GMT
 MD5Sum:
- aae476b138f37283bbe3ba8f28f2fcb9 585 Packages
- af3ded08f933580c60529bb47a8ef680 400 Packages.gz
+ 3336c6e3307a1b87a98ddc365929a899 585 Packages
+ 089c7251556c71ac9c3cbf7a3291dd00 401 Packages.gz
 SHA256:
- c21a3b4502655e8f1f6f04573edc11bb54df0c4f390353d25bf95aca3594dcf1 585 Packages
- 53a895da23bd99d91485672e73b39f61dffb34500a54d28080e6781437cc9195 400 Packages.gz
+ ef2c2a2b1b16768ad0b5792b87753857d2ec970d83dfb535f3f7dc0c116b2369 585 Packages
+ f96988d2851cebd606ccb96c75f030c485df251be5d10ed248cd2535ebf321a0 401 Packages.gz
