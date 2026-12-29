@@ -3,13 +3,13 @@ Label: LightHome
 Suite: stable
 Codename: stable
 Version: 1.0
-Architectures: iphoneos-arm64
+Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: LightHome rootless iOS tweaks
-Date: Tue, 29 Dec 2026 06:38:36 GMT
+Date: Tue, 29 Dec 2026 12:25:17 GMT
 MD5Sum:
- 12c6882aab8e9b4bcda1a0d3c911f51f 585 Packages
- 409ebe197ff41765380737af62e15d92 401 Packages.gz
+ 61e741c4e29243cf0ac3cac3df15046d 1267 Packages
+ 4b8aaeb612d59a0ff25686a548d75161 584 Packages.gz
 SHA256:
- 1b9397d7f4832c042158b185e16a52cdd01fe42012b6981efa90cb5b660fcbb4 585 Packages
- 3fd512513e57fc25f407789c258905b6b93725589ad94f8a2b24767db5722946 401 Packages.gz
+ 461563eac1b8ae75f1147d1783c755b97ff2a0240e58db55f3ec6d4183cddf22 1267 Packages
+ fa1d390b650a5955c20c29679a817eb54f25344f72a6df69685e236a2a8f035c 584 Packages.gz

@@ -1,0 +1,27 @@
+{
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "适用于多巴胺 RootHide 隐根越狱的测试版。请先卸载旧版或自行转换的 LightHome，避免重复加载。\n\n在「设置 → 轻触返回」打开「开启双击轻触」。快速轻触两次，无需按下实体键。开启后，单次轻触等待约 0.32 秒。\n\n作者：柿子",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "tabname": "更新日志",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "## 0.1.16\n\n- 首次发布多巴胺 RootHide 隐根测试版，使用独立包名，保留原有设置项。\n- 针对 SE3 双击无响应，改为在 0.32 秒内识别两次轻触。请在设置中开启双击后测试。\n- 锁屏、切换应用或按下实体键时取消待执行的轻触。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

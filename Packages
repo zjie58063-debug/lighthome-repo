@@ -14,3 +14,20 @@ Size: 39556
 MD5sum: deca798b50edee72282d678bcc5c197b
 SHA256: ad101a6858007e6745c034082b6c04e7f3989b610d28952dbc8cb5f968fc614b
 
+Package: local.lighthome.roothide
+Name: LightHome (RootHide)
+Version: 0.1.16
+Architecture: iphoneos-arm64e
+Description: LightHome for Dopamine RootHide. Two light touches trigger the selected double-tap action.
+Maintainer: LightHome
+Author: 柿子
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Conflicts: local.lighthome
+SileoDepiction: https://zjie58063-debug.github.io/lighthome-repo/roothide.json
+Icon: https://zjie58063-debug.github.io/lighthome-repo/LightHomeIcon.png
+Filename: LightHomeRH_0.1.16_iphoneos-arm64e.deb
+Size: 40752
+MD5sum: 02e48646cdd20dcb6a6a6b9bc88da6b6
+SHA256: caddb57bbc04e2294dbbb5098d5046b1a36698c497ceb3430d918873834c5e7d
+
