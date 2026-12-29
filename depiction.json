@@ -18,6 +18,11 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
+          "markdown": "## 0.1.11\n\n- 恢复 0.1.9 的双击轻触识别顺序，处理 0.1.10 中双击回桌面和打开多任务失效的问题。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "## 0.1.10\n\n- 桌面双击轻触 Home 改用系统多任务入口，并支持双击识别振动反馈。\n- 修正系统设置中的 LightHome 图标大小和圆角。",
           "useSpacing": true
         },
