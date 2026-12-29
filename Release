@@ -1,0 +1,13 @@
+Origin: LightHome
+Label: LightHome
+Suite: stable
+Codename: stable
+Version: 1.0
+Architectures: iphoneos-arm64
+Description: LightHome rootless iOS tweaks
+MD5Sum:
+ acda2d3acba0a42508b4d57cdc7ded24 432 Packages
+ 55598cb8ceb9988fce5f6784df50f04a 317 Packages.gz
+SHA256:
+ deab38a183be2b22abf9f8bf13260834bfc35033b0e27b5287e2d79562bfcf1e 432 Packages
+ 29b9dc36468427693986b0fac7ddce46f5d983b5337a79b77ceda89e4ffb9056 317 Packages.gz
