@@ -7,7 +7,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "适用于多巴胺 RootHide 隐根越狱的测试版。请先卸载旧版或自行转换的 LightHome，避免重复加载。\n\n在「设置 → 轻触返回」打开「开启双击轻触」。快速轻触两次，无需按下实体键。开启后，单次轻触等待约 0.32 秒。\n\n作者：柿子",
+          "markdown": "适用于多巴胺 RootHide 隐根越狱的测试版。请先卸载旧版或自行转换的 LightHome，避免重复加载。\n\n在「设置 → 轻触返回」打开「开启双击轻触」。快速轻触两次，无需按下实体键。等待时间可在「响应模式」调整，零等待会暂停双击。\n\n作者：柿子",
           "useSpacing": true
         }
       ]
@@ -16,6 +16,11 @@
       "tabname": "更新日志",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "## 0.1.18\n\n- 新增轻触响应模式，可选零等待、极速 100 毫秒、快速 150 毫秒、标准 220 毫秒（默认）、兼容 320 毫秒。\n- 零等待会暂时停用双击，保留长触和双击设置。关闭双击时所有档位都跳过双击等待。",
+          "useSpacing": true
+        },
         {
           "class": "DepictionMarkdownView",
           "markdown": "## 0.1.17\n\n- 新增振动反馈设置，单击、双击和长触可分别开关，默认震感依次为轻、适中、强。\n- 提供轻、适中、强、柔和、清脆五种震感。可分别测试振动，保留原有振动总开关状态。",
