@@ -18,6 +18,11 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
+          "markdown": "## 0.1.17\n\n- 新增振动反馈设置，单击、双击和长触可分别开关，默认震感依次为轻、适中、强。\n- 提供轻、适中、强、柔和、清脆五种震感。可分别测试振动，保留原有振动总开关状态。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "## 0.1.15\n\n- 关闭长触时跳过锁屏、解锁后的延迟处理。仅在启用「上一个 App」动作时记录应用切换。\n- 缩小键盘监听范围，减少黑名单判断时重复查询前台应用的次数。\n- 按需复用振动反馈对象，保留原有手势和设置。",
           "useSpacing": true
         },
