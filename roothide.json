@@ -18,6 +18,11 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
+          "markdown": "## 0.1.17\n\n- 新增振动反馈设置，单击、双击和长触可分别开关，默认震感依次为轻、适中、强。\n- 提供轻、适中、强、柔和、清脆五种震感。可分别测试振动，保留原有振动总开关状态。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "## 0.1.16\n\n- 首次发布多巴胺 RootHide 隐根测试版，使用独立包名，保留原有设置项。\n- 针对 SE3 双击无响应，改为在 0.32 秒内识别两次轻触。请在设置中开启双击后测试。\n- 锁屏、切换应用或按下实体键时取消待执行的轻触。",
           "useSpacing": true
         }
